@@ -126,8 +126,7 @@ existing components update depends on the consuming application's integration.
 
 ## License
 
-No license file is included in this repository. Confirm the licensing terms with
-the maintainer before reuse or redistribution.
+This project is licensed under the [MIT License](LICENSE).
 
 ## Author
 
