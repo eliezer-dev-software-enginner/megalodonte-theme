@@ -3,12 +3,14 @@ plugins {
     id("maven-publish")
 }
 
-group = "megalodonte"
-version = "1.0.0-beta"
+val jitpackBuild = System.getenv("JITPACK") == "true"
+group = if (jitpackBuild) System.getenv("GROUP") else "megalodonte"
+version = if (jitpackBuild) System.getenv("VERSION") else "1.0.0-beta"
 
 repositories {
     mavenCentral()
     mavenLocal()
+    if (jitpackBuild) maven { url = uri("https://jitpack.io") }
 }
 
 java {
@@ -27,7 +29,8 @@ dependencies {
     testImplementation("org.mockito:mockito-core:5.10.0")
     testImplementation("org.mockito:mockito-junit-jupiter:5.10.0")
 
-    api("megalodonte:megalodonte-core:1.0.0-beta")
+    api(if (jitpackBuild) "com.github.eliezer-dev-software-enginner:megalodonte-core:0.0.0"
+        else "megalodonte:megalodonte-core:1.0.0-beta")
 }
 
 //tasks.test {

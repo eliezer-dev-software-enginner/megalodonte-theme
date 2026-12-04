@@ -16,18 +16,23 @@ colors, typography, spacing, padding, and border values.
 The default border is a light gray (`#cbd5e1`) with a one-pixel width, so inputs
 and other controls using the theme border remain visible on white surfaces.
 
-## Installation (Maven Local)
+## Installation
 
-This build requires a Java 25 toolchain and the
-`megalodonte:megalodonte-core:1.0.0-beta` artifact in Maven Local (or another
-repository configured for the build). Once core is available, publish this
-library locally:
+Applications normally consume the tagged JitPack artifact:
+
+```kotlin
+repositories { mavenCentral(); maven { url = uri("https://jitpack.io") } }
+dependencies { implementation("com.github.eliezer-dev-software-enginner:megalodonte-theme:0.0.0") }
+```
+
+For ecosystem development, this build requires a Java 25 toolchain and the local
+`megalodonte-core` artifact. Publish this library locally with:
 
 ```bash
 ./gradlew publishToMavenLocal
 ```
 
-Add it to your project:
+Then use the local coordinates:
 
 ```kotlin
 repositories {
