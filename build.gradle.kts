@@ -29,7 +29,7 @@ dependencies {
     testImplementation("org.mockito:mockito-core:5.10.0")
     testImplementation("org.mockito:mockito-junit-jupiter:5.10.0")
 
-    api(if (jitpackBuild) "com.github.eliezer-dev-software-enginner:megalodonte-core:0.0.0"
+    api(if (jitpackBuild) "com.github.eliezer-dev-software-enginner:megalodonte-core:0.0.1"
         else "megalodonte:megalodonte-core:1.0.0-beta")
 }
 

@@ -26,7 +26,7 @@ Applications normally consume the tagged JitPack artifact:
 
 ```kotlin
 repositories { mavenCentral(); maven { url = uri("https://jitpack.io") } }
-dependencies { implementation("com.github.eliezer-dev-software-enginner:megalodonte-theme:0.0.0") }
+dependencies { implementation("com.github.eliezer-dev-software-enginner:megalodonte-theme:0.0.1") }
 ```
 
 For ecosystem development, this build requires a Java 25 toolchain and the local
